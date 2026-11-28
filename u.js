@@ -1,1 +1,1 @@
-var U="https://rugs-maternity-mechanical-yields.trycloudflare.com";
+var U="https://vip-along-threaded-bind.trycloudflare.com";

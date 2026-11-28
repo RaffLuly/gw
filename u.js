@@ -1,1 +1,1 @@
-var U="https://dock-stockings-mph-jay.trycloudflare.com";
+var U="https://albuquerque-stood-dialog-sorted.trycloudflare.com";

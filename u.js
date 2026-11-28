@@ -1,1 +1,1 @@
-var U="https://salt-applicable-terrace-permits.trycloudflare.com";
+var U="https://appeared-governance-size-seek.trycloudflare.com";

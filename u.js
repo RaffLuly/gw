@@ -1,1 +1,1 @@
-var U="https://dated-circles-pools-clock.trycloudflare.com";
+var U="https://salt-applicable-terrace-permits.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://newman-apt-paradise-ivory.trycloudflare.com";
+var U="https://rugs-maternity-mechanical-yields.trycloudflare.com";

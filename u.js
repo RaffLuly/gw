@@ -1,1 +1,1 @@
-var U="https://innocent-cups-editorials-rpg.trycloudflare.com";
+var U="https://api.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://digit-carlos-voters-ceramic.trycloudflare.com";
+var U="https://checklist-forever-recovered-camping.trycloudflare.com";

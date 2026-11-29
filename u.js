@@ -1,1 +1,1 @@
-var U="https://essay-comes-alternatively-uncle.trycloudflare.com";
+var U="https://rehabilitation-parallel-assure-rational.trycloudflare.com";

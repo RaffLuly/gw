@@ -1,1 +1,1 @@
-var U="https://passport-hopes-faced-equipment.trycloudflare.com";
+var U="https://antarctica-viking-modify-theme.trycloudflare.com";

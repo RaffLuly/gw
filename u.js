@@ -1,1 +1,1 @@
-var U="https://moss-chat-participation-nyc.trycloudflare.com";
+var U="https://resist-feb-criteria-nylon.trycloudflare.com";

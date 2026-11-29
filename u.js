@@ -1,1 +1,1 @@
-var U="https://checklist-forever-recovered-camping.trycloudflare.com";
+var U="https://scheduled-careers-cheese-barnes.trycloudflare.com";

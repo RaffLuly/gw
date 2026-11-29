@@ -1,1 +1,1 @@
-var U="https://onion-freedom-primarily-halloween.trycloudflare.com";
+var U="https://belong-joining-candidate-presence.trycloudflare.com";

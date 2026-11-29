@@ -1,1 +1,1 @@
-var U="https://berry-metallic-specifications-ringtones.trycloudflare.com";
+var U="https://saved-helping-framed-lease.trycloudflare.com";

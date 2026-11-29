@@ -1,1 +1,1 @@
-var U="https://york-textbook-observed-phone.trycloudflare.com";
+var U="https://bin-pee-chronicles-compute.trycloudflare.com";

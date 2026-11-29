@@ -1,1 +1,1 @@
-var U="https://tennessee-jamie-provision-bunny.trycloudflare.com";
+var U="https://clean-browsing-wondering-safari.trycloudflare.com";

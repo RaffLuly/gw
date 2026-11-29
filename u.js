@@ -1,1 +1,1 @@
-var U="https://consumers-tough-devel-quiet.trycloudflare.com";
+var U="https://prepaid-declaration-street-addressed.trycloudflare.com";

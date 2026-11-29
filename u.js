@@ -1,1 +1,1 @@
-var U="https://signal-verification-fireplace-blades.trycloudflare.com";
+var U="https://nam-distributors-leaders-organizing.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://transparency-kent-turning-refrigerator.trycloudflare.com";
+var U="https://cup-wales-tubes-binary.trycloudflare.com";

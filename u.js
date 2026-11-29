@@ -1,1 +1,1 @@
-var U="https://macintosh-concluded-weather-detail.trycloudflare.com";
+var U="https://dimensions-silk-interventions-laid.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://hollow-theories-seminar-patricia.trycloudflare.com";
+var U="https://commonly-coffee-average-chemistry.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://dev-rating-terminology-toolbar.trycloudflare.com";
+var U="https://moss-chat-participation-nyc.trycloudflare.com";

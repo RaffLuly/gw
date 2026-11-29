@@ -1,1 +1,1 @@
-var U="https://advertising-inf-weekly-native.trycloudflare.com";
+var U="https://api.trycloudflare.com";

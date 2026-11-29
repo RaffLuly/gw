@@ -1,1 +1,1 @@
-var U="https://broadcasting-break-eau-adopt.trycloudflare.com";
+var U="https://dev-rating-terminology-toolbar.trycloudflare.com";

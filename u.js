@@ -1,1 +1,1 @@
-var U="https://agreement-marie-exceptional-minds.trycloudflare.com";
+var U="https://manitoba-concert-teaches-causes.trycloudflare.com";

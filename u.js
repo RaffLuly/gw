@@ -1,1 +1,1 @@
-var U="https://bin-pee-chronicles-compute.trycloudflare.com";
+var U="https://incl-plot-wonderful-joke.trycloudflare.com";

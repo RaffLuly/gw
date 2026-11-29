@@ -1,1 +1,1 @@
-var U="https://autos-bride-lighting-proceeding.trycloudflare.com";
+var U="https://api.trycloudflare.com";

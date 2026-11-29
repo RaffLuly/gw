@@ -1,1 +1,1 @@
-var U="https://feeding-prototype-ruth-customized.trycloudflare.com";
+var U="https://bought-reminder-efficiently-dimension.trycloudflare.com";

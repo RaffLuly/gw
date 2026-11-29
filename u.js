@@ -1,1 +1,1 @@
-var U="https://departments-notebooks-revolutionary-thereby.trycloudflare.com";
+var U="https://berry-metallic-specifications-ringtones.trycloudflare.com";

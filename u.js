@@ -1,1 +1,1 @@
-var U="https://scheduled-careers-cheese-barnes.trycloudflare.com";
+var U="https://api.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://prepaid-declaration-street-addressed.trycloudflare.com";
+var U="https://episode-smoke-advice-viewed.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://chronic-humor-taylor-vids.trycloudflare.com";
+var U="https://reasoning-aberdeen-administrative-laugh.trycloudflare.com";

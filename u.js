@@ -1,1 +1,1 @@
-var U="https://synopsis-manager-wizard-avatar.trycloudflare.com";
+var U="https://neutral-heath-eggs-imagine.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://cup-wales-tubes-binary.trycloudflare.com";
+var U="https://api.trycloudflare.com";

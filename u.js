@@ -1,1 +1,1 @@
-var U="https://man-always-something-realize.trycloudflare.com";
+var U="https://innocent-cups-editorials-rpg.trycloudflare.com";

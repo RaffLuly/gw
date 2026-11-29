@@ -1,1 +1,1 @@
-var U="https://vinyl-ken-legendary-berkeley.trycloudflare.com";
+var U="https://objective-mardi-accidents-borough.trycloudflare.com";

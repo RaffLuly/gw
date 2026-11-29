@@ -1,1 +1,1 @@
-var U="https://functioning-coupons-garage-genuine.trycloudflare.com";
+var U="https://departments-notebooks-revolutionary-thereby.trycloudflare.com";

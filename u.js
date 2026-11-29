@@ -1,1 +1,1 @@
-var U="https://rehabilitation-parallel-assure-rational.trycloudflare.com";
+var U="https://functioning-coupons-garage-genuine.trycloudflare.com";

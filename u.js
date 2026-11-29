@@ -1,1 +1,1 @@
-var U="https://reasoning-aberdeen-administrative-laugh.trycloudflare.com";
+var U="https://signal-verification-fireplace-blades.trycloudflare.com";

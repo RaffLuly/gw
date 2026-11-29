@@ -1,1 +1,1 @@
-var U="https://incl-plot-wonderful-joke.trycloudflare.com";
+var U="https://knowledge-ordinary-provides-consolidation.trycloudflare.com";

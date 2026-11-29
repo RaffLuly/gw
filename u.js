@@ -1,1 +1,1 @@
-var U="https://twisted-dramatically-signal-essentially.trycloudflare.com";
+var U="https://passport-hopes-faced-equipment.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://bought-reminder-efficiently-dimension.trycloudflare.com";
+var U="https://macintosh-concluded-weather-detail.trycloudflare.com";

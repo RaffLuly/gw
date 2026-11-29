@@ -1,1 +1,1 @@
-var U="https://subsidiary-bracelets-purple-keyboard.trycloudflare.com";
+var U="https://api.trycloudflare.com";

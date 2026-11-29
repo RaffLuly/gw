@@ -1,1 +1,1 @@
-var U="https://manitoba-concert-teaches-causes.trycloudflare.com";
+var U="https://chronic-humor-taylor-vids.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://episode-smoke-advice-viewed.trycloudflare.com";
+var U="https://internet-voip-pee-polyester.trycloudflare.com";

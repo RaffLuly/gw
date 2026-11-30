@@ -1,1 +1,1 @@
-var U="https://windsor-permit-involve-behind.trycloudflare.com";
+var U="https://dinner-abu-investigated-costs.trycloudflare.com";

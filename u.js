@@ -1,1 +1,1 @@
-var U="https://wed-needs-signing-achieve.trycloudflare.com";
+var U="https://original-node-frontpage-ricky.trycloudflare.com";

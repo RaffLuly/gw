@@ -1,1 +1,1 @@
-var U="https://housing-myers-ready-ericsson.trycloudflare.com";
+var U="https://locking-operational-instrument-wheels.trycloudflare.com";

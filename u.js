@@ -1,1 +1,1 @@
-var U="https://commodity-fans-thats-boring.trycloudflare.com";
+var U="https://cargo-unlock-luxury-ties.trycloudflare.com";

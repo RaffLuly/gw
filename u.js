@@ -1,1 +1,1 @@
-var U="https://runs-provides-association-baseline.trycloudflare.com";
+var U="https://smoke-deposit-graduation-pts.trycloudflare.com";

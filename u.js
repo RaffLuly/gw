@@ -1,1 +1,1 @@
-var U="https://cargo-unlock-luxury-ties.trycloudflare.com";
+var U="https://enhanced-rear-hobby-discovered.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://targets-legislative-growth-reggae.trycloudflare.com";
+var U="https://beverly-forming-kitty-lib.trycloudflare.com";

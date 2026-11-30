@@ -1,1 +1,1 @@
-var U="https://dinner-abu-investigated-costs.trycloudflare.com";
+var U="https://titten-lion-cologne-champion.trycloudflare.com";

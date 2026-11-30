@@ -1,1 +1,1 @@
-var U="https://bat-focusing-act-ext.trycloudflare.com";
+var U="https://assuming-ready-operations-discharge.trycloudflare.com";

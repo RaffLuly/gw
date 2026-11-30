@@ -1,1 +1,1 @@
-var U="https://certificate-records-relatively-weed.trycloudflare.com";
+var U="https://housing-myers-ready-ericsson.trycloudflare.com";

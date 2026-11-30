@@ -1,1 +1,1 @@
-var U="https://family-rides-halifax-tables.trycloudflare.com";
+var U="https://viewer-gloves-proven-referring.trycloudflare.com";

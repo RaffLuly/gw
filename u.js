@@ -1,1 +1,1 @@
-var U="https://bear-collaborative-rochester-minus.trycloudflare.com";
+var U="https://broke-everything-amino-rendered.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://titten-lion-cologne-champion.trycloudflare.com";
+var U="https://casio-sbjct-causes-coupled.trycloudflare.com";

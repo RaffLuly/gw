@@ -1,1 +1,1 @@
-var U="https://laptop-adjacent-sent-allan.trycloudflare.com";
+var U="https://hit-edmonton-photography-erik.trycloudflare.com";

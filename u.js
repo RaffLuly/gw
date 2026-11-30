@@ -1,1 +1,1 @@
-var U="https://casio-sbjct-causes-coupled.trycloudflare.com";
+var U="https://bat-focusing-act-ext.trycloudflare.com";

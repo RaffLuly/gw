@@ -1,1 +1,1 @@
-var U="https://locking-operational-instrument-wheels.trycloudflare.com";
+var U="https://vocal-tall-inquiries-requested.trycloudflare.com";

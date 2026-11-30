@@ -1,1 +1,1 @@
-var U="https://studios-bradford-partially-entertaining.trycloudflare.com";
+var U="https://likes-respondent-brisbane-pos.trycloudflare.com";

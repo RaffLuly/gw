@@ -1,1 +1,1 @@
-var U="https://media-buffalo-happened-bidder.trycloudflare.com";
+var U="https://bear-collaborative-rochester-minus.trycloudflare.com";

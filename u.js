@@ -1,1 +1,1 @@
-var U="https://viewer-gloves-proven-referring.trycloudflare.com";
+var U="https://hotel-participation-port-index.trycloudflare.com";

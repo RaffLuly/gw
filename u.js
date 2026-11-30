@@ -1,1 +1,1 @@
-var U="https://excluding-skins-suitable-emphasis.trycloudflare.com";
+var U="https://calculated-jury-shorts-friendly.trycloudflare.com";

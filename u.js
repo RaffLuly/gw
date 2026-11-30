@@ -1,1 +1,1 @@
-var U="https://hit-edmonton-photography-erik.trycloudflare.com";
+var U="https://excluding-skins-suitable-emphasis.trycloudflare.com";

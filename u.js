@@ -1,1 +1,1 @@
-var U="https://relationship-intention-integrity-copies.trycloudflare.com";
+var U="https://api.trycloudflare.com";

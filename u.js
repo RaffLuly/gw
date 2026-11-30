@@ -1,1 +1,1 @@
-var U="https://combine-skiing-mat-fwd.trycloudflare.com";
+var U="https://targets-legislative-growth-reggae.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://klein-ensemble-marked-ment.trycloudflare.com";
+var U="https://api.trycloudflare.com";

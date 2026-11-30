@@ -1,1 +1,1 @@
-var U="https://directories-westminster-allowance-arrived.trycloudflare.com";
+var U="https://mailed-electron-bryant-promotional.trycloudflare.com";

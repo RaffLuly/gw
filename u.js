@@ -1,1 +1,1 @@
-var U="https://original-node-frontpage-ricky.trycloudflare.com";
+var U="https://api.trycloudflare.com";

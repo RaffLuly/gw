@@ -1,1 +1,1 @@
-var U="https://passenger-till-side-moscow.trycloudflare.com";
+var U="https://wed-needs-signing-achieve.trycloudflare.com";

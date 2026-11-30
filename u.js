@@ -1,1 +1,1 @@
-var U="https://expires-appropriations-lock-turbo.trycloudflare.com";
+var U="https://circuit-figure-culture-kilometers.trycloudflare.com";

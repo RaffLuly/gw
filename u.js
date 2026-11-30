@@ -1,1 +1,1 @@
-var U="https://vids-regional-laser-expressions.trycloudflare.com";
+var U="https://pharmaceuticals-reception-talked-ira.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://edgar-encountered-spirituality-pas.trycloudflare.com";
+var U="https://family-rides-halifax-tables.trycloudflare.com";

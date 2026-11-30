@@ -1,1 +1,1 @@
-var U="https://broke-everything-amino-rendered.trycloudflare.com";
+var U="https://api.trycloudflare.com";

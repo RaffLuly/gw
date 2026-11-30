@@ -1,1 +1,1 @@
-var U="https://enhanced-rear-hobby-discovered.trycloudflare.com";
+var U="https://passenger-till-side-moscow.trycloudflare.com";

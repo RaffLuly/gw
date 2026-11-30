@@ -1,1 +1,1 @@
-var U="https://reaching-dairy-boating-maui.trycloudflare.com";
+var U="https://windsor-permit-involve-behind.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://navigate-bernard-admissions-neighborhood.trycloudflare.com";
+var U="https://vintage-johns-mailto-motel.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://calculated-jury-shorts-friendly.trycloudflare.com";
+var U="https://counter-aus-powder-consumer.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://vocal-tall-inquiries-requested.trycloudflare.com";
+var U="https://media-buffalo-happened-bidder.trycloudflare.com";

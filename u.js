@@ -1,1 +1,1 @@
-var U="https://smoke-deposit-graduation-pts.trycloudflare.com";
+var U="https://certificate-records-relatively-weed.trycloudflare.com";

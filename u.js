@@ -1,1 +1,1 @@
-var U="https://happiness-give-bought-remix.trycloudflare.com";
+var U="https://api.trycloudflare.com";

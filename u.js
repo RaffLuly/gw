@@ -1,1 +1,1 @@
-var U="https://variance-kruger-opposition-concerned.trycloudflare.com";
+var U="https://leads-snap-socks-coastal.trycloudflare.com";

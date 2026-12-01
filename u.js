@@ -1,1 +1,1 @@
-var U="https://basics-web-genes-productions.trycloudflare.com";
+var U="https://cricket-bringing-teach-foot.trycloudflare.com";

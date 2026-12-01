@@ -1,1 +1,1 @@
-var U="https://integrity-gospel-fool-tags.trycloudflare.com";
+var U="https://magnitude-fiction-supports-polo.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://perhaps-inspiration-ministers-cloud.trycloudflare.com";
+var U="https://api.trycloudflare.com";

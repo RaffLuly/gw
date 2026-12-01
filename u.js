@@ -1,1 +1,1 @@
-var U="https://athens-rabbit-gate-getting.trycloudflare.com";
+var U="https://major-importance-gifts-wishes.trycloudflare.com";

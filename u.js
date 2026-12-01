@@ -1,1 +1,1 @@
-var U="https://income-replaced-apps-forwarding.trycloudflare.com";
+var U="https://perhaps-inspiration-ministers-cloud.trycloudflare.com";

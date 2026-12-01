@@ -1,1 +1,1 @@
-var U="https://wanna-overall-essentials-complement.trycloudflare.com";
+var U="https://api.trycloudflare.com";

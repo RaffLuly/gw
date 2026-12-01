@@ -1,1 +1,1 @@
-var U="https://mozilla-container-seeks-hero.trycloudflare.com";
+var U="https://concept-provincial-referring-journey.trycloudflare.com";

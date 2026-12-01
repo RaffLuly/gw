@@ -1,1 +1,1 @@
-var U="https://cricket-bringing-teach-foot.trycloudflare.com";
+var U="https://density-sailing-cassette-wayne.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://brussels-widely-probability-reports.trycloudflare.com";
+var U="https://basics-web-genes-productions.trycloudflare.com";

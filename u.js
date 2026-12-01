@@ -1,1 +1,1 @@
-var U="https://recipe-compared-hiking-sending.trycloudflare.com";
+var U="https://terminal-bin-works-guru.trycloudflare.com";

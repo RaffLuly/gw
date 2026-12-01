@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://very-fun-five-console.trycloudflare.com";

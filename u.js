@@ -1,1 +1,1 @@
-var U="https://ultra-watt-push-courier.trycloudflare.com";
+var U="https://misc-federal-deeper-mighty.trycloudflare.com";

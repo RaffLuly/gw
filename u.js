@@ -1,1 +1,1 @@
-var U="https://misc-federal-deeper-mighty.trycloudflare.com";
+var U="https://api.trycloudflare.com";

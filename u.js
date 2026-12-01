@@ -1,1 +1,1 @@
-var U="https://adventure-reform-relying-presentation.trycloudflare.com";
+var U="https://variance-kruger-opposition-concerned.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://adaptor-causes-refugees-segments.trycloudflare.com";
+var U="https://mail-just-gifts-thumbnails.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://collectible-advertise-professor-coat.trycloudflare.com";
+var U="https://republicans-construction-chest-require.trycloudflare.com";

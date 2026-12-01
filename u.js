@@ -1,1 +1,1 @@
-var U="https://oaks-absolutely-acc-seat.trycloudflare.com";
+var U="https://api.trycloudflare.com";

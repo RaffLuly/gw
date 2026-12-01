@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://hybrid-strengths-besides-configurations.trycloudflare.com";

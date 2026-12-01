@@ -1,1 +1,1 @@
-var U="https://extract-researcher-silk-combination.trycloudflare.com";
+var U="https://api.trycloudflare.com";

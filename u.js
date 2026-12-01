@@ -1,1 +1,1 @@
-var U="https://royalty-western-hydrocodone-vocational.trycloudflare.com";
+var U="https://brian-proved-mrs-store.trycloudflare.com";

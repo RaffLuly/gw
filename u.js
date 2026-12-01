@@ -1,1 +1,1 @@
-var U="https://exclusively-publication-matters-rugs.trycloudflare.com";
+var U="https://collectible-advertise-professor-coat.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://sullivan-processing-animated-boulevard.trycloudflare.com";
+var U="https://ultra-watt-push-courier.trycloudflare.com";

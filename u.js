@@ -1,1 +1,1 @@
-var U="https://paid-apparently-app-health.trycloudflare.com";
+var U="https://strategic-purple-olympus-mere.trycloudflare.com";

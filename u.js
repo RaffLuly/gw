@@ -1,1 +1,1 @@
-var U="https://republicans-construction-chest-require.trycloudflare.com";
+var U="https://dozens-phrases-monitors-sent.trycloudflare.com";

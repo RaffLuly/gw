@@ -1,1 +1,1 @@
-var U="https://maintained-relevance-piece-awesome.trycloudflare.com";
+var U="https://paid-apparently-app-health.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://table-sight-spare-key.trycloudflare.com";
+var U="https://extract-researcher-silk-combination.trycloudflare.com";

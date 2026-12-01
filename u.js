@@ -1,1 +1,1 @@
-var U="https://primarily-agencies-condo-promotion.trycloudflare.com";
+var U="https://mean-red-designers-empire.trycloudflare.com";

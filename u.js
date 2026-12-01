@@ -1,1 +1,1 @@
-var U="https://davis-embassy-presence-promotes.trycloudflare.com";
+var U="https://income-replaced-apps-forwarding.trycloudflare.com";

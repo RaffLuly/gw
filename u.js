@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://bits-underwear-powered-located.trycloudflare.com";

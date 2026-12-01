@@ -1,1 +1,1 @@
-var U="https://beds-surface-programmers-cotton.trycloudflare.com";
+var U="https://resistance-dns-spirituality-baptist.trycloudflare.com";

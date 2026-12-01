@@ -1,1 +1,1 @@
-var U="https://resistance-dns-spirituality-baptist.trycloudflare.com";
+var U="https://constitute-profession-quantum-sampling.trycloudflare.com";

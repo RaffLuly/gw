@@ -1,1 +1,1 @@
-var U="https://different-increase-strike-bell.trycloudflare.com";
+var U="https://brussels-widely-probability-reports.trycloudflare.com";

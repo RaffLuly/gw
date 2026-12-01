@@ -1,1 +1,1 @@
-var U="https://hunting-working-conclude-nowhere.trycloudflare.com";
+var U="https://cited-reads-nomination-saints.trycloudflare.com";

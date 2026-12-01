@@ -1,1 +1,1 @@
-var U="https://challenged-strong-come-stop.trycloudflare.com";
+var U="https://installation-newbie-humidity-argued.trycloudflare.com";

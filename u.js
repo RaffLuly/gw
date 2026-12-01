@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://challenged-strong-come-stop.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://suburban-diversity-enemies-nec.trycloudflare.com";
+var U="https://this-trim-maker-intense.trycloudflare.com";

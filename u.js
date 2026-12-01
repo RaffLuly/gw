@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://mozilla-container-seeks-hero.trycloudflare.com";

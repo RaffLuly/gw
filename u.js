@@ -1,1 +1,1 @@
-var U="https://magnitude-fiction-supports-polo.trycloudflare.com";
+var U="https://mortality-legislative-agrees-alfred.trycloudflare.com";

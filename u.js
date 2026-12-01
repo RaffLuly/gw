@@ -1,1 +1,1 @@
-var U="https://mic-stars-newfoundland-vhs.trycloudflare.com";
+var U="https://hunting-working-conclude-nowhere.trycloudflare.com";

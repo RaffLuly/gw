@@ -1,1 +1,1 @@
-var U="https://mail-just-gifts-thumbnails.trycloudflare.com";
+var U="https://table-sight-spare-key.trycloudflare.com";

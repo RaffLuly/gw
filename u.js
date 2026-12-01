@@ -1,1 +1,1 @@
-var U="https://won-yamaha-duty-drawing.trycloudflare.com";
+var U="https://conversion-both-reseller-fri.trycloudflare.com";

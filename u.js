@@ -1,1 +1,1 @@
-var U="https://leads-snap-socks-coastal.trycloudflare.com";
+var U="https://mic-stars-newfoundland-vhs.trycloudflare.com";

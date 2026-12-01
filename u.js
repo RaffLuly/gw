@@ -1,1 +1,1 @@
-var U="https://installation-newbie-humidity-argued.trycloudflare.com";
+var U="https://spirituality-emails-ccd-someone.trycloudflare.com";

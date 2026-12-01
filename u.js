@@ -1,1 +1,1 @@
-var U="https://brian-proved-mrs-store.trycloudflare.com";
+var U="https://recipe-compared-hiking-sending.trycloudflare.com";

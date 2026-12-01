@@ -1,1 +1,1 @@
-var U="https://constitute-profession-quantum-sampling.trycloudflare.com";
+var U="https://adaptor-causes-refugees-segments.trycloudflare.com";

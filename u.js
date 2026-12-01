@@ -1,1 +1,1 @@
-var U="https://hurricane-drainage-evans-duties.trycloudflare.com";
+var U="https://wanna-overall-essentials-complement.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://study-suspended-choices-endless.trycloudflare.com";
+var U="https://trigger-personally-coated-son.trycloudflare.com";

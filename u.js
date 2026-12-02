@@ -1,1 +1,1 @@
-var U="https://approximate-beatles-relationships-biographies.trycloudflare.com";
+var U="https://princess-entertainment-determination-frank.trycloudflare.com";

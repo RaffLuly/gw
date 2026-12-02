@@ -1,1 +1,1 @@
-var U="https://princess-entertainment-determination-frank.trycloudflare.com";
+var U="https://proportion-breed-constant-attacks.trycloudflare.com";

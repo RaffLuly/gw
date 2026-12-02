@@ -1,1 +1,1 @@
-var U="https://minneapolis-discovered-step-sherman.trycloudflare.com";
+var U="https://api.trycloudflare.com";

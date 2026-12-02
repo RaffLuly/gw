@@ -1,1 +1,1 @@
-var U="https://rational-spaces-lamb-scratch.trycloudflare.com";
+var U="https://api.trycloudflare.com";

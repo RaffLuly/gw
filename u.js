@@ -1,1 +1,1 @@
-var U="https://scanning-alarm-integral-distributors.trycloudflare.com";
+var U="https://fifth-dom-lie-artistic.trycloudflare.com";

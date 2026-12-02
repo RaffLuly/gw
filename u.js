@@ -1,1 +1,1 @@
-var U="https://immediately-intent-shelter-nova.trycloudflare.com";
+var U="https://applicant-eddie-rack-dates.trycloudflare.com";

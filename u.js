@@ -1,1 +1,1 @@
-var U="https://repair-shoes-mitsubishi-period.trycloudflare.com";
+var U="https://ntsc-hopkins-signatures-asked.trycloudflare.com";

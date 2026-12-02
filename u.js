@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://issue-subscribers-prostate-appendix.trycloudflare.com";

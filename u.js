@@ -1,1 +1,1 @@
-var U="https://idaho-bless-dos-cite.trycloudflare.com";
+var U="https://api.trycloudflare.com";

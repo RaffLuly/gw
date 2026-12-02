@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://peoples-ser-tall-neo.trycloudflare.com";

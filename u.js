@@ -1,1 +1,1 @@
-var U="https://denver-mall-forgotten-contain.trycloudflare.com";
+var U="https://printable-maple-poison-carlo.trycloudflare.com";

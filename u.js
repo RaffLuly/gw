@@ -1,1 +1,1 @@
-var U="https://lovers-divorce-dee-satisfy.trycloudflare.com";
+var U="https://study-suspended-choices-endless.trycloudflare.com";

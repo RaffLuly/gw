@@ -1,1 +1,1 @@
-var U="https://gel-spice-smaller-cite.trycloudflare.com";
+var U="https://measures-payment-satisfy-tradition.trycloudflare.com";

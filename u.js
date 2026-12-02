@@ -1,1 +1,1 @@
-var U="https://weather-linda-replica-functioning.trycloudflare.com";
+var U="https://heat-cave-brings-peak.trycloudflare.com";

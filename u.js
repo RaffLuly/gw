@@ -1,1 +1,1 @@
-var U="https://receipt-tuning-reservoir-bodies.trycloudflare.com";
+var U="https://shepherd-advisors-student-garage.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://makers-sunglasses-marie-microwave.trycloudflare.com";
+var U="https://isp-lately-wives-dev.trycloudflare.com";

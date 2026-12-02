@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://var-clara-selection-inter.trycloudflare.com";

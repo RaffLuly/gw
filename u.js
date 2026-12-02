@@ -1,1 +1,1 @@
-var U="https://stanley-twist-favourites-biblical.trycloudflare.com";
+var U="https://api.trycloudflare.com";

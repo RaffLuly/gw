@@ -1,1 +1,1 @@
-var U="https://dakota-ask-jvc-forward.trycloudflare.com";
+var U="https://rational-spaces-lamb-scratch.trycloudflare.com";

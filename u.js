@@ -1,1 +1,1 @@
-var U="https://fireplace-threaded-maine-villages.trycloudflare.com";
+var U="https://colin-metadata-clear-classic.trycloudflare.com";

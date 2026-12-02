@@ -1,1 +1,1 @@
-var U="https://organized-rely-improvement-eagle.trycloudflare.com";
+var U="https://api.trycloudflare.com";

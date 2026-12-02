@@ -1,1 +1,1 @@
-var U="https://ntsc-hopkins-signatures-asked.trycloudflare.com";
+var U="https://organized-rely-improvement-eagle.trycloudflare.com";

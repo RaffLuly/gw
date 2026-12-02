@@ -1,1 +1,1 @@
-var U="https://voice-copyrights-dogs-tears.trycloudflare.com";
+var U="https://happiness-mainly-noon-loads.trycloudflare.com";

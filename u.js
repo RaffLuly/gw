@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://problems-elvis-quizzes-guam.trycloudflare.com";

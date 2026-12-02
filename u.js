@@ -1,1 +1,1 @@
-var U="https://gregory-agricultural-cigarettes-classic.trycloudflare.com";
+var U="https://witness-communist-inspection-protein.trycloudflare.com";

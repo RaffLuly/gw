@@ -1,1 +1,1 @@
-var U="https://trigger-personally-coated-son.trycloudflare.com";
+var U="https://api.trycloudflare.com";

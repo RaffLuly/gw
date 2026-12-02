@@ -1,1 +1,1 @@
-var U="https://isp-lately-wives-dev.trycloudflare.com";
+var U="https://denver-mall-forgotten-contain.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://witness-communist-inspection-protein.trycloudflare.com";
+var U="https://receipt-tuning-reservoir-bodies.trycloudflare.com";

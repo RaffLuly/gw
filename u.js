@@ -1,1 +1,1 @@
-var U="https://shepherd-advisors-student-garage.trycloudflare.com";
+var U="https://fireplace-threaded-maine-villages.trycloudflare.com";

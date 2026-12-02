@@ -1,1 +1,1 @@
-var U="https://problems-elvis-quizzes-guam.trycloudflare.com";
+var U="https://growth-filling-southwest-technical.trycloudflare.com";

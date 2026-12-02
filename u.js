@@ -1,1 +1,1 @@
-var U="https://replacement-disclosure-special-buyers.trycloudflare.com";
+var U="https://gregory-agricultural-cigarettes-classic.trycloudflare.com";

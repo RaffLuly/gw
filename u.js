@@ -1,1 +1,1 @@
-var U="https://provides-gray-facts-ensemble.trycloudflare.com";
+var U="https://cheers-shake-prospective-border.trycloudflare.com";

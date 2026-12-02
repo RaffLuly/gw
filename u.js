@@ -1,1 +1,1 @@
-var U="https://colin-metadata-clear-classic.trycloudflare.com";
+var U="https://reservoir-moved-bucks-bunny.trycloudflare.com";

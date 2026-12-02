@@ -1,1 +1,1 @@
-var U="https://peoples-ser-tall-neo.trycloudflare.com";
+var U="https://repair-shoes-mitsubishi-period.trycloudflare.com";

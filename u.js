@@ -1,1 +1,1 @@
-var U="https://issue-subscribers-prostate-appendix.trycloudflare.com";
+var U="https://streets-texts-investigated-makers.trycloudflare.com";

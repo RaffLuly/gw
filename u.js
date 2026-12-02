@@ -1,1 +1,1 @@
-var U="https://african-internationally-horn-apparently.trycloudflare.com";
+var U="https://lovers-divorce-dee-satisfy.trycloudflare.com";

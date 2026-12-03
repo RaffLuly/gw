@@ -1,1 +1,1 @@
-var U="https://deserve-origin-live-copyright.trycloudflare.com";
+var U="https://difficulties-collectibles-measured-coordinated.trycloudflare.com";

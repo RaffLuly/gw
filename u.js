@@ -1,1 +1,1 @@
-var U="https://genome-how-faqs-integrate.trycloudflare.com";
+var U="https://proceedings-pad-troubleshooting-introducing.trycloudflare.com";

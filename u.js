@@ -1,1 +1,1 @@
-var U="https://lawyers-chose-invision-univ.trycloudflare.com";
+var U="https://potatoes-absorption-reprint-alternatively.trycloudflare.com";

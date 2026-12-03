@@ -1,1 +1,1 @@
-var U="https://secretariat-nothing-developments-ozone.trycloudflare.com";
+var U="https://tractor-consent-asian-recommendation.trycloudflare.com";

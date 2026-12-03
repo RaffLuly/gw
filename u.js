@@ -1,1 +1,1 @@
-var U="https://treat-polls-rick-metallica.trycloudflare.com";
+var U="https://swaziland-port-clothes-river.trycloudflare.com";

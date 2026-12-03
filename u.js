@@ -1,1 +1,1 @@
-var U="https://chapter-minutes-comply-elizabeth.trycloudflare.com";
+var U="https://api.trycloudflare.com";

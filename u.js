@@ -1,1 +1,1 @@
-var U="https://jumping-massachusetts-customized-bone.trycloudflare.com";
+var U="https://qualification-paperbacks-heater-requirements.trycloudflare.com";

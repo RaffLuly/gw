@@ -1,1 +1,1 @@
-var U="https://applicant-eddie-rack-dates.trycloudflare.com";
+var U="https://api.trycloudflare.com";

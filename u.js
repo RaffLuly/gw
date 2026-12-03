@@ -1,1 +1,1 @@
-var U="https://machinery-cargo-mate-comply.trycloudflare.com";
+var U="https://history-none-mustang-arm.trycloudflare.com";

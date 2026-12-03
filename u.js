@@ -1,1 +1,1 @@
-var U="https://difficulties-collectibles-measured-coordinated.trycloudflare.com";
+var U="https://api.trycloudflare.com";

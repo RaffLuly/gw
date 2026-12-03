@@ -1,1 +1,1 @@
-var U="https://leaf-idol-limitations-intelligence.trycloudflare.com";
+var U="https://fireplace-significant-stories-shapes.trycloudflare.com";

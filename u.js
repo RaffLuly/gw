@@ -1,1 +1,1 @@
-var U="https://andrews-experiences-interpreted-workshop.trycloudflare.com";
+var U="https://api.trycloudflare.com";

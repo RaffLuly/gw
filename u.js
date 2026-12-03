@@ -1,1 +1,1 @@
-var U="https://shown-editing-miracle-column.trycloudflare.com";
+var U="https://defeat-question-min-cute.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://survive-friends-organisations-dictionaries.trycloudflare.com";
+var U="https://stood-deviant-pose-lean.trycloudflare.com";

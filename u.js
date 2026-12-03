@@ -1,1 +1,1 @@
-var U="https://qualification-paperbacks-heater-requirements.trycloudflare.com";
+var U="https://lets-web-substance-potential.trycloudflare.com";

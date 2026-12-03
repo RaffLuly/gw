@@ -1,1 +1,1 @@
-var U="https://tomato-representatives-defined-leg.trycloudflare.com";
+var U="https://bullet-feof-kirk-benchmark.trycloudflare.com";

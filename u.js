@@ -1,1 +1,1 @@
-var U="https://scales-hydrogen-johnson-anyway.trycloudflare.com";
+var U="https://mining-vocational-had-timer.trycloudflare.com";

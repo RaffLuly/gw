@@ -1,1 +1,1 @@
-var U="https://calculations-planet-checked-nov.trycloudflare.com";
+var U="https://geek-clocks-isa-rendered.trycloudflare.com";

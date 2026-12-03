@@ -1,1 +1,1 @@
-var U="https://collectables-publisher-podcasts-skip.trycloudflare.com";
+var U="https://lifetime-attitude-workflow-materials.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://juan-efficiency-advice-inform.trycloudflare.com";
+var U="https://disable-car-lectures-feedback.trycloudflare.com";

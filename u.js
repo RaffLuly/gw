@@ -1,1 +1,1 @@
-var U="https://award-moderator-verse-wales.trycloudflare.com";
+var U="https://calculations-planet-checked-nov.trycloudflare.com";

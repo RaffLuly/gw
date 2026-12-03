@@ -1,1 +1,1 @@
-var U="https://thursday-wallace-justice-sender.trycloudflare.com";
+var U="https://analog-herbs-myers-transcript.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://jury-loud-rocks-treasury.trycloudflare.com";
+var U="https://sprint-discovered-depending-var.trycloudflare.com";

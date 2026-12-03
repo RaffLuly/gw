@@ -1,1 +1,1 @@
-var U="https://sol-preparation-concerts-fighters.trycloudflare.com";
+var U="https://fix-group-kept-handle.trycloudflare.com";

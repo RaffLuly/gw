@@ -1,1 +1,1 @@
-var U="https://heavily-loc-artist-trout.trycloudflare.com";
+var U="https://instruments-vary-entities-soviet.trycloudflare.com";

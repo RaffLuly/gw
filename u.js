@@ -1,1 +1,1 @@
-var U="https://businesses-jason-chorus-jumping.trycloudflare.com";
+var U="https://api.trycloudflare.com";

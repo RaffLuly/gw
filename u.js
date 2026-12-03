@@ -1,1 +1,1 @@
-var U="https://instruments-vary-entities-soviet.trycloudflare.com";
+var U="https://machinery-cargo-mate-comply.trycloudflare.com";

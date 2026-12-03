@@ -1,1 +1,1 @@
-var U="https://defeat-question-min-cute.trycloudflare.com";
+var U="https://secretariat-nothing-developments-ozone.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://caused-butterfly-tony-july.trycloudflare.com";
+var U="https://dividend-homepage-losing-duck.trycloudflare.com";

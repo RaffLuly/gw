@@ -1,1 +1,1 @@
-var U="https://bullet-feof-kirk-benchmark.trycloudflare.com";
+var U="https://leaf-idol-limitations-intelligence.trycloudflare.com";

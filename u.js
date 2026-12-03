@@ -1,1 +1,1 @@
-var U="https://approach-specify-pest-wheel.trycloudflare.com";
+var U="https://thursday-wallace-justice-sender.trycloudflare.com";

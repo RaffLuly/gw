@@ -1,1 +1,1 @@
-var U="https://freelance-filed-mood-candidate.trycloudflare.com";
+var U="https://method-lotus-rug-incorporate.trycloudflare.com";

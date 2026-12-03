@@ -1,1 +1,1 @@
-var U="https://dividend-homepage-losing-duck.trycloudflare.com";
+var U="https://treat-polls-rick-metallica.trycloudflare.com";

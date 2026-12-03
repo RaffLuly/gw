@@ -1,1 +1,1 @@
-var U="https://potatoes-absorption-reprint-alternatively.trycloudflare.com";
+var U="https://collectables-publisher-podcasts-skip.trycloudflare.com";

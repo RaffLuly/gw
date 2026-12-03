@@ -1,1 +1,1 @@
-var U="https://sprint-discovered-depending-var.trycloudflare.com";
+var U="https://shown-editing-miracle-column.trycloudflare.com";

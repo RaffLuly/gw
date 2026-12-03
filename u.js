@@ -1,1 +1,1 @@
-var U="https://motorcycle-wagon-labeled-caribbean.trycloudflare.com";
+var U="https://survive-friends-organisations-dictionaries.trycloudflare.com";

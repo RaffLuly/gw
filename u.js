@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://jury-loud-rocks-treasury.trycloudflare.com";

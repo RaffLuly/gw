@@ -1,1 +1,1 @@
-var U="https://pregnancy-forest-serious-bailey.trycloudflare.com";
+var U="https://wholesale-jazz-space-used.trycloudflare.com";

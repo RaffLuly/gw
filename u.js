@@ -1,1 +1,1 @@
-var U="https://breeding-doe-len-circuits.trycloudflare.com";
+var U="https://gym-bios-commonwealth-clinic.trycloudflare.com";

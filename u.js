@@ -1,1 +1,1 @@
-var U="https://mining-vocational-had-timer.trycloudflare.com";
+var U="https://juan-efficiency-advice-inform.trycloudflare.com";

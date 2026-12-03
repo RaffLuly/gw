@@ -1,1 +1,1 @@
-var U="https://tractor-consent-asian-recommendation.trycloudflare.com";
+var U="https://deserve-origin-live-copyright.trycloudflare.com";

@@ -1,1 +1,1 @@
-var U="https://replacement-recent-potato-suggested.trycloudflare.com";
+var U="https://button-alternative-subsequent-low.trycloudflare.com";

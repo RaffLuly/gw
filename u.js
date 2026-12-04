@@ -1,1 +1,1 @@
-var U="https://metabolism-colour-okay-notices.trycloudflare.com";
+var U="https://api.trycloudflare.com";

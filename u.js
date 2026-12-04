@@ -1,1 +1,1 @@
-var U="https://api.trycloudflare.com";
+var U="https://qualify-conducted-troubleshooting-device.trycloudflare.com";

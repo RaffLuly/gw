@@ -1,1 +1,1 @@
-var U="https://button-alternative-subsequent-low.trycloudflare.com";
+var U="https://api.trycloudflare.com";

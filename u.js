@@ -1,1 +1,1 @@
-var U="https://home-bennett-mentor-presented.trycloudflare.com";
+var U="https://api.trycloudflare.com";

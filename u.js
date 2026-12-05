@@ -1,1 +1,1 @@
-var U="https://novelty-given-rome-assistant.trycloudflare.com";
+var U="https://benjamin-commitments-vacuum-jim.trycloudflare.com";
